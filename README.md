@@ -122,4 +122,4 @@ All tests run against [The Internet](https://the-internet.herokuapp.com/) — a 
 
 **Ryan Lorenzen** — QA Analyst & Test Automation Engineer  
 ISTQB CTAL-TAE | Selenium | Python | Cape Town, South Africa  
-[LinkedIn](www.linkedin.com/in/ryan-lorenzen-69b120a3) · [GitHub](https://github.com/RyanLorenzen)
+[LinkedIn](https://www.linkedin.com/in/ryan-lorenzen-69b120a3) · [GitHub](https://github.com/RyanLorenzen)
