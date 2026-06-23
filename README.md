@@ -1,5 +1,7 @@
 # selenium-web-testing-suite
 
+![Tests](https://github.com/RyanLorenzen/selenium-web-testing-suite/actions/workflows/tests.yml/badge.svg)
+
 A functional UI test automation framework built with Python, Selenium WebDriver, and pytest — following the **Page Object Model (POM)** design pattern.
 
 Built to demonstrate real-world test automation practices: clean separation of test logic from page interactions, explicit waits, reusable fixtures, and structured reporting.
@@ -115,6 +117,12 @@ pytest tests/ --html=report.html --self-contained-html
 ## Target Application
 
 All tests run against [The Internet](https://the-internet.herokuapp.com/) — a publicly available test practice site maintained by Dave Haeffner. No account required, no rate limits.
+
+---
+
+## CI/CD
+
+This project uses GitHub Actions to automatically run the full test suite on every push to `main`. The badge at the top of this README reflects the current status of the latest run.
 
 ---
 
